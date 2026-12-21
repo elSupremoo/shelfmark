@@ -9,6 +9,7 @@ import static com.github.tomakehurst.wiremock.core.WireMockConfiguration.wireMoc
 import static org.assertj.core.api.Assertions.assertThat;
 
 import java.time.Duration;
+import java.time.Instant;
 import java.util.List;
 import java.util.Map;
 
@@ -147,6 +148,32 @@ class HarvestJobIntegrationTest {
 			.isEqualTo(idsBefore.get("oai:oaktrust.library.tamu.edu:1969.1/158184"));
 		assertThat(this.records.findById(idsAfter.get("oai:oaktrust.library.tamu.edu:1969.1/158184")).orElseThrow().getTitle())
 			.startsWith("The Pepper Wreck: a Portuguese Indiaman");
+	}
+
+	@Test
+	void reharvestingReplacesValuesStoredWithEntitiesStillEscaped() throws Exception {
+		// A row as harvests stored it before the second level of escaping was decoded.
+		LocalRecord stale = new LocalRecord("oai:oaktrust.library.tamu.edu:1969.1/1604055");
+		stale.setTitle("Gig &apos;Em Week Open House 2012 Food");
+		stale.setSubjects(List.of("Military parades &amp; ceremonies"));
+		stale.setPublisher("Texas A &amp; M University. Libraries");
+		stale.setHarvestedAt(Instant.parse("2026-12-21T18:13:13Z"));
+		Long id = this.records.save(stale).getId();
+		oai.stubFor(get(urlPathEqualTo("/oai/request")).withQueryParam("resumptionToken", absent())
+			.willReturn(aResponse().withHeader("Content-Type", "text/xml")
+				.withBody(Fixtures.read("oai/listrecords-escaped.xml"))));
+
+		assertThat(awaitFinished(startHarvest("{}")).getStatus()).isEqualTo(BatchStatus.COMPLETED);
+
+		assertThat(this.records.count()).isEqualTo(3);
+		LocalRecord updated = this.records.findById(id).orElseThrow();
+		assertThat(updated.getTitle()).isEqualTo("Gig 'Em Week Open House 2012 Food");
+		assertThat(updated.getSubjects()).containsExactly("Military parades & ceremonies");
+		assertThat(updated.getPublisher()).isEqualTo("Texas A & M University. Libraries");
+		assertThat(this.mvc.get().uri("/api/records/local/" + id).exchange()).hasStatusOk()
+			.bodyJson()
+			.extractingPath("$.title")
+			.isEqualTo("Gig 'Em Week Open House 2012 Food");
 	}
 
 	@Test

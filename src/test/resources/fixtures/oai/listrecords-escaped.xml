@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><!-- Synthetic page in OAKTrust's format. The first two records are escaped twice, the way OAKTrust sends values (the first one's text is copied from a 2026-12-21 harvest); the third is escaped once, as a repository should. --><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-12-21T18:13:13Z</responseDate><request verb="ListRecords" metadataPrefix="oai_dc">https://oaktrust.library.tamu.edu/server/oai/request</request><ListRecords><record><header><identifier>oai:oaktrust.library.tamu.edu:1969.1/1604055</identifier><datestamp>2026-04-29T15:40:00Z</datestamp><setSpec>col_1969.1_1604001</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:doc="http://www.lyncode.com/xoai" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+   <dc:title>Gig &amp;apos;Em Week Open House 2012 Food</dc:title>
+   <dc:subject>Military parades &amp;amp; ceremonies</dc:subject>
+   <dc:date>2012</dc:date>
+   <dc:type>Photograph</dc:type>
+   <dc:identifier>https://hdl.handle.net/1969.1/1604055</dc:identifier>
+   <dc:publisher>Texas A &amp;amp; M University. Libraries</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:oaktrust.library.tamu.edu:1969.1/1609990</identifier><datestamp>2026-04-30T14:20:00Z</datestamp><setSpec>col_1969.1_1604001</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:doc="http://www.lyncode.com/xoai" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+   <dc:title>2025 Annual Meeting of the Friends of the Texas A&amp;amp;M University Libraries</dc:title>
+   <dc:creator>O&amp;apos;Brien, Tom&amp;#225;s</dc:creator>
+   <dc:subject>Q&amp;amp;A</dc:subject>
+   <dc:subject>Q&amp;amp;A</dc:subject>
+   <dc:description>The &amp;quot;85 Millionth Volume&amp;quot; program &amp;#8211; markup such as &amp;lt;b&amp;gt; was removed, and the caf&amp;#xE9; menu &amp;#x1F4DA; stayed. Write &amp;amp;amp; for &amp;amp; in HTML.</dc:description>
+   <dc:date>2025-04-30</dc:date>
+   <dc:identifier>https://hdl.handle.net/1969.1/1609990</dc:identifier>
+   <dc:publisher>Texas A &amp;amp; M University. Libraries</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:oaktrust.library.tamu.edu:1969.1/1609991</identifier><datestamp>2026-04-30T14:21:00Z</datestamp><setSpec>col_1969.1_1604001</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:doc="http://www.lyncode.com/xoai" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+   <dc:title>Gig &apos;Em, &quot;AT&amp;T&quot; &lt;2012&gt; caf&#233; notes</dc:title>
+   <dc:subject>R &amp; D</dc:subject>
+   <dc:description>Lists of tools, parts &amp;c. for the Aggie band.</dc:description>
+   <dc:date>2012</dc:date>
+   <dc:identifier>https://hdl.handle.net/1969.1/1609991</dc:identifier>
+</oai_dc:dc>
+</metadata></record><resumptionToken completeListSize="3" cursor="0"/></ListRecords></OAI-PMH>

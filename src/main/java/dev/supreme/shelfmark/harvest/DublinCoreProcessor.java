@@ -19,6 +19,11 @@ import dev.supreme.shelfmark.source.Text;
  * {@code dc:date} values (accession and availability timestamps as well as the issue date),
  * so the issue date is taken as the first value that is not a full timestamp. Records with
  * no title are filtered out.
+ * <p>
+ * OAKTrust's {@code oai_dc} output escapes values twice: a title stored as
+ * {@code Texas A&M} arrives as {@code Texas A&amp;amp;M}, and the XML parser's one level of
+ * unescaping leaves {@code &amp;} in the text. Every value is therefore decoded once more
+ * here, before it is trimmed or truncated.
  */
 public class DublinCoreProcessor implements ItemProcessor<OaiRecord, HarvestedRecord> {
 
@@ -31,17 +36,17 @@ public class DublinCoreProcessor implements ItemProcessor<OaiRecord, HarvestedRe
 		if (record.deleted()) {
 			return HarvestedRecord.deletion(record.identifier());
 		}
-		String title = first(record.values("title"));
+		String title = first(values(record, "title"));
 		if (title == null) {
 			return null;
 		}
-		String issued = issued(record.values("date"));
+		String issued = issued(values(record, "date"));
 		return new HarvestedRecord(record.identifier(), false, parseDatestamp(record.datestamp()),
-				Text.truncate(title, 2000), limit(record.values("creator"), 15, 200),
-				limit(record.values("subject"), 20, 150), Text.truncate(first(record.values("description")), 10000),
-				Text.truncate(first(record.values("publisher")), 1000), issued, year(issued),
-				Text.truncate(first(record.values("type")), 255), handleUrl(record.values("identifier")),
-				isbns(record.values("identifier")), limit(record.setSpecs(), 20, 90));
+				Text.truncate(title, 2000), limit(values(record, "creator"), 15, 200),
+				limit(values(record, "subject"), 20, 150), Text.truncate(first(values(record, "description")), 10000),
+				Text.truncate(first(values(record, "publisher")), 1000), issued, year(issued),
+				Text.truncate(first(values(record, "type")), 255), handleUrl(values(record, "identifier")),
+				isbns(values(record, "identifier")), limit(record.setSpecs(), 20, 90));
 	}
 
 	static String issued(List<String> dates) {
@@ -96,6 +101,18 @@ public class DublinCoreProcessor implements ItemProcessor<OaiRecord, HarvestedRe
 		catch (DateTimeParseException ex) {
 			return null;
 		}
+	}
+
+	/** The element's values with one more level of character references decoded. */
+	static List<String> values(OaiRecord record, String element) {
+		List<String> values = new ArrayList<>();
+		for (String value : record.values(element)) {
+			String decoded = Text.clean(Text.decodeEntities(value));
+			if (decoded != null) {
+				values.add(decoded);
+			}
+		}
+		return values;
 	}
 
 	private static String first(List<String> values) {

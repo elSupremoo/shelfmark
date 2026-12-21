@@ -209,7 +209,11 @@ marked deleted by the repository, so the index holds 198.
 - **Dublin Core mapping.** DSpace sends several `dc:date` values (accession and
   availability timestamps besides the issue date). The issue date is the first
   value that is not a full timestamp. The handle URL becomes the record link,
-  and ISBNs are taken only from identifiers that look like ISBNs.
+  and ISBNs are taken only from identifiers that look like ISBNs. OAKTrust
+  escapes values twice (`Texas A&M` arrives as `Texas A&amp;amp;M`), so after
+  XML parsing every value is decoded once more: XML and HTML entities and
+  numeric references, in a single pass, with a bare `&` left alone. Rows stored
+  before this decoding was added are corrected when a harvest sees them again.
 
 A harvest can also run when the app starts, through Spring Boot's batch
 runner. Pass job parameters in Spring Batch's `name=value,type,identifying`
@@ -293,11 +297,12 @@ Open Library and OAI-PMH responses (`src/test/resources/fixtures`). Remote base
 URLs in the test profile point at a closed local port, so a missed stub fails
 instead of reaching the internet.
 
-Backend coverage includes MARC parsing, ISBN handling, merging rules, timeouts
-and errors per connector, the host allowlist, resumption-token paging, the
-record cap, restart from a saved position, the full batch job on H2 (counts,
-idempotent re-runs, updates, deletions, a failing repository, the one-at-a-time
-rule), the startup harvest, and every API status code with its problem detail.
+Backend coverage includes MARC parsing, ISBN handling, decoding of doubly escaped
+Dublin Core values, merging rules, timeouts and errors per connector, the host
+allowlist, resumption-token paging, the record cap, restart from a saved
+position, the full batch job on H2 (counts, idempotent re-runs, updates,
+deletions, a failing repository, the one-at-a-time rule), the startup harvest,
+and every API status code with its problem detail.
 
 `PostgresIntegrationTest` runs the migrations and full-text search against
 PostgreSQL 17 in Testcontainers. It is skipped when no Docker daemon is
