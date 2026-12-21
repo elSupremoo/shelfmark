@@ -305,8 +305,9 @@ deletions, a failing repository, the one-at-a-time rule), the startup harvest,
 and every API status code with its problem detail.
 
 `PostgresIntegrationTest` runs the migrations and full-text search against
-PostgreSQL 17 in Testcontainers. It is skipped when no Docker daemon is
-reachable; start Docker to run it.
+PostgreSQL 17 in Testcontainers; it passed on the development machine on
+2026-12-21. It is skipped when no Docker daemon is reachable; start Docker to
+run it.
 
 ## Not built yet
 
@@ -321,9 +322,6 @@ reachable; start Docker to run it.
   records, not shelf locations in any particular library.
 - The UI's source labels are fixed in the front end rather than read from the
   server.
-- The PostgreSQL path has only been verified by the Testcontainers test
-  definition. It was not run on the development machine, where Docker was not
-  running.
 - No user accounts, no rate limiting, and no production deployment
   configuration.
 
