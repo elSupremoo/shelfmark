@@ -296,8 +296,7 @@ rule), the startup harvest, and every API status code with its problem detail.
 
 `PostgresIntegrationTest` runs the migrations and full-text search against
 PostgreSQL 17 in Testcontainers. It is skipped when no Docker daemon is
-reachable. The CI workflow (`.github/workflows/ci.yml`) runs both suites,
-including this test, on GitHub's Ubuntu runners.
+reachable; start Docker to run it.
 
 ## Not built yet
 
