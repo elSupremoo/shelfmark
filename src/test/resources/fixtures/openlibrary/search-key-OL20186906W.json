@@ -1,0 +1,37 @@
+{
+  "numFound": 1,
+  "start": 0,
+  "numFoundExact": true,
+  "q": "key:/works/OL20186906W",
+  "docs": [
+    {
+      "author_name": [
+        "Kieran Healy"
+      ],
+      "first_publish_year": 2018,
+      "isbn": [
+        "0691181616",
+        "9780691181622",
+        "0691185069",
+        "0691181624",
+        "9780691185064",
+        "9780691181615"
+      ],
+      "key": "/works/OL20186906W",
+      "lcc": [
+        "QA-0076.90000000.I52 H43 2019",
+        "QA-0076.90000000.I52 H43 2018"
+      ],
+      "publisher": [
+        "Princeton University Press"
+      ],
+      "title": "Data Visualization",
+      "subject": [
+        "Information visualization",
+        "Programming languages (electronic computers)",
+        "R (Computer program language)",
+        "Visual analytics"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "numFound": 2757,
+  "start": 0,
+  "numFoundExact": true,
+  "q": "data visualization",
+  "docs": [
+    {
+      "author_name": [
+        "Kieran Healy"
+      ],
+      "edition_count": 3,
+      "first_publish_year": 2018,
+      "isbn": [
+        "0691181616",
+        "9780691181622",
+        "0691185069",
+        "0691181624",
+        "9780691185064",
+        "9780691181615"
+      ],
+      "key": "/works/OL20186906W",
+      "lcc": [
+        "QA-0076.90000000.I52 H43 2019",
+        "QA-0076.90000000.I52 H43 2018"
+      ],
+      "publisher": [
+        "Princeton University Press"
+      ],
+      "title": "Data Visualization",
+      "subject": [
+        "Information visualization",
+        "Programming languages (electronic computers)",
+        "R (Computer program language)",
+        "Visual analytics"
+      ]
+    },
+    {
+      "author_name": [
+        "Scott Murray"
+      ],
+      "edition_count": 4,
+      "first_publish_year": 2013,
+      "isbn": [
+        "9781449340247",
+        "1449340253",
+        "1449340245",
+        "9781449361082",
+        "9781449340254",
+        "9781449339739"
+      ],
+      "key": "/works/OL17581291W",
+      "lcc": [
+        "QA-0076.62500000",
+        "QA-0076.73000000.J38 M87 2013"
+      ],
+      "publisher": [
+        "O'Reilly Media, Incorporated",
+        "O'Reilly Media, Inc, USA"
+      ],
+      "title": "Interactive Data Visualization For The Web",
+      "subject": [
+        "Interactive computer graphics",
+        "Handbooks, manuals",
+        "Internet programming",
+        "Information science",
+        "Web programming",
+        "Data processing"
+      ]
+    },
+    {
+      "author_name": [
+        "Cole Nussbaumer Knaflic"
+      ],
+      "edition_count": 12,
+      "first_publish_year": 2015,
+      "isbn": [
+        "9781119621492",
+        "9781119621584",
+        "1119002257",
+        "8550804681",
+        "1119621585",
+        "9788441542969"
+      ],
+      "key": "/works/OL17659741W",
+      "lcc": [
+        "QA-0076.90000000.I52",
+        "QA-0076.90000000.I52 K534 2015"
+      ],
+      "publisher": [
+        "Alta Books",
+        "Wiley & Sons, Incorporated, John"
+      ],
+      "title": "Storytelling with Data",
+      "subject": [
+        "Computer graphics",
+        "Business communication",
+        "Information visualization",
+        "Applied",
+        "General",
+        "Meetings & presentations"
+      ]
+    }
+  ]
+}
