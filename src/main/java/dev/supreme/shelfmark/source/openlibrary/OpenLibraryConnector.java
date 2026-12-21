@@ -22,8 +22,11 @@ public class OpenLibraryConnector implements SourceConnector {
 
 	private static final Pattern WORK_ID = Pattern.compile("OL\\d{1,12}W");
 
-	/** Open Library stores LC classes in a sortable padded form: "QA-0076.90000000.I52 H43 2019". */
-	private static final Pattern PADDED_LCC = Pattern.compile("([A-Z]{1,3})-0*(\\d+)(?:\\.(\\d*?)0*)?(?=[.\\s]|$)(.*)");
+	/**
+	 * Open Library stores LC classes in a sortable padded form: "QA-0076.90000000.I52 H43 2019",
+	 * with the class letters padded by dashes ("P--0093.50000000 E937 2017").
+	 */
+	private static final Pattern PADDED_LCC = Pattern.compile("([A-Z]{1,3})-+0*(\\d+)(?:\\.(\\d*?)0*)?(?=[.\\s]|$)(.*)");
 
 	private final RestClient client;
 

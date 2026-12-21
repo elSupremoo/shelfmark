@@ -71,7 +71,8 @@ class OpenLibraryConnectorTest {
 	void paddedClassNumbersAreShownTheWayLibrariesWriteThem() {
 		assertThat(OpenLibraryConnector.denormalizeLcc("QA-0076.90000000.I52 H43 2019")).isEqualTo("QA76.9.I52 H43 2019");
 		assertThat(OpenLibraryConnector.denormalizeLcc("QA-0076.62500000")).isEqualTo("QA76.625");
-		assertThat(OpenLibraryConnector.denormalizeLcc("Z-0699.00000000.A1")).isEqualTo("Z699.A1");
+		assertThat(OpenLibraryConnector.denormalizeLcc("P--0093.50000000 E937 2017")).isEqualTo("P93.5 E937 2017");
+		assertThat(OpenLibraryConnector.denormalizeLcc("T--0385.00000000.T452 2008")).isEqualTo("T385.T452 2008");
 		assertThat(OpenLibraryConnector.denormalizeLcc("not padded")).isEqualTo("not padded");
 	}
 
