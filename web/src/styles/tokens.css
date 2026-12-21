@@ -1,0 +1,59 @@
+/*
+ * Design tokens. Colors were checked against WCAG 2.1: every text pair is at least 4.5:1,
+ * and control borders (--control-border on white) are 3.8:1 for non-text contrast.
+ */
+:root {
+  /* Surfaces */
+  --paper: #fbfaf6;
+  --card: #ffffff;
+  --label: #fffdf7;
+
+  /* Ink */
+  --ink: #26221e;
+  --ink-muted: #5f574f;
+  --rule: #d9d2c7;
+  --control-border: #8c8277;
+
+  /* The one accent: reading-room green. Used for spines, links, focus and the primary action. */
+  --accent: #1d5c4d;
+  --accent-strong: #14453a;
+  --accent-tint: #e7efeb;
+  --spine-blank: #b8aea2;
+
+  /* Notices */
+  --notice-ink: #7a4510;
+  --notice-bg: #faf1e4;
+  --error-ink: #8e2f22;
+  --error-bg: #fbedea;
+
+  /* Type */
+  --font-serif: 'Newsreader Variable', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-sans: 'Atkinson Hyperlegible Next Variable', 'Segoe UI', system-ui, sans-serif;
+
+  /* Major-third scale on a 17px body */
+  --step--1: 0.85rem;
+  --step-0: 1.0625rem;
+  --step-1: 1.328rem;
+  --step-2: 1.66rem;
+  --step-3: 2.075rem;
+  --step-4: 2.594rem;
+
+  --leading-body: 1.55;
+  --leading-tight: 1.15;
+  --measure: 70ch;
+
+  /* Spacing on a 4px grid */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+
+  --page-width: 58rem;
+  --radius-s: 2px;
+  --radius-m: 4px;
+  --focus-ring: 3px solid var(--accent);
+}
