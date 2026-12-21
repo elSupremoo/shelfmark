@@ -60,4 +60,10 @@ describe('ResultCard', () => {
     expect(byline({ authors: [], publisher: null, year: 2001 })).toBe('2001');
     expect(byline({ authors: ['A', 'B', 'C', 'D', 'E'], publisher: null, year: null })).toBe('A; B; C; and 2 more');
   });
+
+  it('does not double the period after a trailing initial', () => {
+    expect(byline({ authors: ['Weber, M.'], publisher: 'Cherry Lake Press', year: 2020 })).toBe(
+      'Weber, M. Cherry Lake Press, 2020',
+    );
+  });
 });

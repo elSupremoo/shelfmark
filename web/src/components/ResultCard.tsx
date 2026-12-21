@@ -25,7 +25,8 @@ export function byline(item: Pick<ResultItem, 'authors' | 'publisher' | 'year'>)
   }
   const imprint = [item.publisher, item.year].filter((v) => v !== null && v !== undefined && v !== '').join(', ');
   if (imprint) parts.push(imprint);
-  return parts.join('. ');
+  // Names that end in an initial ("Weber, M.") already supply the period.
+  return parts.reduce((text, part) => (text ? `${text}${text.endsWith('.') ? ' ' : '. '}${part}` : part), '');
 }
 
 /**
