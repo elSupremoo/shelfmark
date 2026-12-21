@@ -1,0 +1,22 @@
+# PostgreSQL for the "postgres" profile:
+#   docker compose up -d
+#   SPRING_PROFILES_ACTIVE=postgres ./mvnw spring-boot:run
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: shelfmark
+      POSTGRES_USER: shelfmark
+      POSTGRES_PASSWORD: shelfmark
+    ports:
+      - "5432:5432"
+    volumes:
+      - shelfmark-pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U shelfmark -d shelfmark"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  shelfmark-pg:
