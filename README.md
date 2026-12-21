@@ -9,11 +9,11 @@ answer and the page says which one is missing.
 
 It is a Spring Boot 4 service with a React front end, built as a single jar.
 
-![Search results for "data visualization"](docs/screenshots/results.png)
+![Search results for "Galveston Bay" from the Library of Congress, Open Library and harvested OAKTrust records](docs/screenshots/results.png)
 
 | Record view | Phone width |
 | --- | --- |
-| ![Record view with call number and subjects](docs/screenshots/record.png) | ![Results at 390 px wide](docs/screenshots/phone.png) |
+| ![Record view of a map harvested from OAKTrust, with subjects and a link to the original record](docs/screenshots/record.png) | ![Results at 390 px wide](docs/screenshots/phone.png) |
 
 ## Sources
 
@@ -180,6 +180,11 @@ curl -H "X-API-Key: $SHELFMARK_ADMIN_API_KEY" http://localhost:8081/api/admin/ha
 
 The harvester is a Spring Batch job (`oaiHarvest`) with one chunk-oriented step.
 The job repository is JDBC-backed, and its tables are created by Flyway.
+
+The index behind the screenshots comes from one run on 2026-12-21 against
+OAKTrust's OAI-PMH endpoint: it read 200 records (the default cap, which
+`shelfmark.harvest.max-records` or a run's `maxRecords` changes), two of them
+marked deleted by the repository, so the index holds 198.
 
 - **Resumption tokens.** The first request sends `verb=ListRecords`,
   `metadataPrefix=oai_dc` and the optional `set`, `from` and `until`. Every later
