@@ -49,6 +49,17 @@ class OutboundHostPolicyTest {
 	}
 
 	@Test
+	void redirectsAreNotFollowed() {
+		server.stubFor(get(urlPathEqualTo("/moved")).willReturn(aResponse().withStatus(302)
+			.withHeader("Location", "http://127.0.0.1:" + server.getPort() + "/elsewhere")));
+		RestClient client = new HttpClientFactory(RestClient.builder(), new OutboundHostPolicy(List.of("localhost")), "test")
+			.create("Local", URI.create(server.baseUrl()), Duration.ofSeconds(1));
+
+		assertThat(client.get().uri("/moved").retrieve().toBodilessEntity().getStatusCode().value()).isEqualTo(302);
+		assertThat(server.getAllServeEvents()).hasSize(1);
+	}
+
+	@Test
 	void hostComparisonIgnoresCase() {
 		OutboundHostPolicy policy = new OutboundHostPolicy(List.of("OpenLibrary.org"));
 		assertThat(policy.allows(URI.create("https://openlibrary.org/search.json"))).isTrue();
