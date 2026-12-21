@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="static/style.xsl"?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-12-21T18:13:13Z</responseDate><request verb="ListRecords" resumptionToken="oai_dc////3">https://oaktrust.library.tamu.edu/server/oai/request</request><ListRecords><record><header><identifier>oai:oaktrust.library.tamu.edu:1969.1/1596922</identifier><datestamp>2025-11-21T19:27:10Z</datestamp><setSpec>com_1969.1_1581963</setSpec><setSpec>com_1969.1_1581962</setSpec><setSpec>com_1969.1_1581938</setSpec><setSpec>com_1969.1_2815</setSpec><setSpec>col_1969.1_1596692</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:doc="http://www.lyncode.com/xoai" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+   <dc:title>A Conversation With Jane Surratt</dc:title>
+   <dc:creator>Wilson, Reginald</dc:creator>
+   <dc:subject>Surratt family</dc:subject>
+   <dc:subject>Historical research</dc:subject>
+   <dc:date>2000</dc:date>
+   <dc:date>2025-10-27T21:02:18Z</dc:date>
+   <dc:date>2025-10-27T21:02:18Z</dc:date>
+   <dc:identifier>https://hdl.handle.net/1969.1/1596922</dc:identifier>
+   <dc:format>application/pdf</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header status="deleted"><identifier>oai:oaktrust.library.tamu.edu:1969.1/2001</identifier><datestamp>2026-12-21T03:56:02Z</datestamp><setSpec>com_1969.1_1</setSpec></header></record><resumptionToken completeListSize="5" cursor="3"/></ListRecords></OAI-PMH>

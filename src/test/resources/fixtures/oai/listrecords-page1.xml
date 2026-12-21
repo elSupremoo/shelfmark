@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="static/style.xsl"?><OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd"><responseDate>2026-12-21T18:13:13Z</responseDate><request verb="ListRecords" metadataPrefix="oai_dc">https://oaktrust.library.tamu.edu/server/oai/request</request><ListRecords><record><header><identifier>oai:oaktrust.library.tamu.edu:1969.1/158184</identifier><datestamp>2021-05-11T15:01:39Z</datestamp><setSpec>com_1969.1_1</setSpec><setSpec>com_1969.1_2815</setSpec><setSpec>col_1969.1_129207</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:doc="http://www.lyncode.com/xoai" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+   <dc:title>The Pepper Wreck : a Portuguese Indiaman at the mouth of the Tagus River</dc:title>
+   <dc:creator>Castro, Filipe Vieira de</dc:creator>
+   <dc:contributor>Crisman, Kevin James</dc:contributor>
+   <dc:contributor>Pulak, Cemal</dc:contributor>
+   <dc:contributor>Smith, Wayne</dc:contributor>
+   <dc:contributor>Rosenheim, James M.</dc:contributor>
+   <dc:subject>Major anthropology</dc:subject>
+   <dc:description>In 1993, during a survey promoted by the Museu Nacional de Arqueologia and the non-profit association Arqueonáutica Centro de Estudos, under the direction of Dr. Francisco Alves, the remains of a ship were found in the mouth of the Tagus River, off the rocks of the fortress São Julião da Barra.</dc:description>
+   <dc:date>2016-09-29T21:37:49Z</dc:date>
+   <dc:date>2016-09-29T21:37:49Z</dc:date>
+   <dc:date>2001-08</dc:date>
+   <dc:date>2001-08</dc:date>
+   <dc:date>August 2001</dc:date>
+   <dc:type>Thesis</dc:type>
+   <dc:type>Text</dc:type>
+   <dc:identifier>https://hdl.handle.net/1969.1/158184</dc:identifier>
+   <dc:language>en</dc:language>
+   <dc:format>application/pdf</dc:format>
+   <dc:format>application/pdf</dc:format>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:oaktrust.library.tamu.edu:1969.1/93302</identifier><datestamp>2021-05-11T15:01:48Z</datestamp><setSpec>com_1969.1_2882</setSpec><setSpec>com_1969.1_1656</setSpec><setSpec>com_1969.1_158830</setSpec><setSpec>com_1969.1_2827</setSpec><setSpec>col_1969.1_2887</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:doc="http://www.lyncode.com/xoai" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+   <dc:title>Development Requirements for Advanced Industrial Heat Pumps</dc:title>
+   <dc:creator>Chappell, R. N.</dc:creator>
+   <dc:creator>Priebe, S. J.</dc:creator>
+   <dc:creator>Bliem, C. J.</dc:creator>
+   <dc:creator>Mills, J. I.</dc:creator>
+   <dc:subject>Industrial Heat Pumps</dc:subject>
+   <dc:subject>Performance Requirements</dc:subject>
+   <dc:subject>Cost Requirements</dc:subject>
+   <dc:description>DOE is attempting to advance the use of heat pumps to save energy in industrial processes. The approach has emphasized developing better heat pump technology and transferring that technology to the private sector.</dc:description>
+   <dc:date>2011-01-27T16:11:39Z</dc:date>
+   <dc:date>2011-01-27T16:11:39Z</dc:date>
+   <dc:date>1985-05</dc:date>
+   <dc:type>Presentation</dc:type>
+   <dc:identifier>ESL-IE-85-05-87</dc:identifier>
+   <dc:identifier>https://hdl.handle.net/1969.1/93302</dc:identifier>
+   <dc:language>en_US</dc:language>
+   <dc:format>application/pdf</dc:format>
+   <dc:publisher>Energy Systems Laboratory (http://esl.tamu.edu)</dc:publisher>
+</oai_dc:dc>
+</metadata></record><record><header><identifier>oai:oaktrust.library.tamu.edu:1969.1/158140</identifier><datestamp>2021-05-11T15:02:13Z</datestamp><setSpec>com_1969.1_1</setSpec><setSpec>com_1969.1_2815</setSpec><setSpec>col_1969.1_2</setSpec></header><metadata><oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:doc="http://www.lyncode.com/xoai" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+   <dc:title>The Effects of Low-Level Wind Shear Orientation, Depth, and Magnitude on Low-Level Rotation in Simulated Supercell Thunderstorms</dc:title>
+   <dc:creator>Guarriello, Felicia Rose</dc:creator>
+   <dc:contributor>Nowotarski, Christopher</dc:contributor>
+   <dc:contributor>Epifanio, Craig</dc:contributor>
+   <dc:contributor>Hetland, Robert</dc:contributor>
+   <dc:subject>low-level shear</dc:subject>
+   <dc:subject>supercell</dc:subject>
+   <dc:description>Supercell thunderstorms simulated using the numerical model CM1 are used to analyze the effects of low-level vertical wind shear on near-ground rotation in the storm. In particular, the parameters being assessed are the orientation, magnitude, and depth of the low-level vertical wind shear.</dc:description>
+   <dc:date>2016-09-22T19:54:23Z</dc:date>
+   <dc:date>2016-09-22T19:54:23Z</dc:date>
+   <dc:date>2016-08</dc:date>
+   <dc:date>2016-08-05</dc:date>
+   <dc:date>August 2016</dc:date>
+   <dc:date>2016-09-22T19:54:23Z</dc:date>
+   <dc:type>Thesis</dc:type>
+   <dc:type>text</dc:type>
+   <dc:identifier>https://hdl.handle.net/1969.1/158140</dc:identifier>
+   <dc:language>en</dc:language>
+   <dc:format>application/pdf</dc:format>
+   <dc:format>application/pdf</dc:format>
+</oai_dc:dc>
+</metadata></record><resumptionToken completeListSize="5" cursor="0">oai_dc////3</resumptionToken></ListRecords></OAI-PMH>
