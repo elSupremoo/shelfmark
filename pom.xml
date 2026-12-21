@@ -26,7 +26,7 @@
 		<marc4j.version>2.9.8</marc4j.version>
 		<wiremock.version>3.13.3</wiremock.version>
 		<frontend-maven-plugin.version>2.0.2</frontend-maven-plugin.version>
-		<node.version>v24.0.0</node.version>
+		<node.version>v24.24.0</node.version>
 	</properties>
 
 	<dependencies>
